@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Basic Meta Tags -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Carter | Portfolio</title>
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header / Navigation -->
+    <header class="site-header">
+      <nav class="navbar" aria-label="Primary">
+        <a class="logo" href="#home">AC</a>
+        <button
+          class="menu-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+        <ul class="nav-links" id="primary-navigation">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <span class="hero-tracer" aria-hidden="true"></span>
+        <div class="hero-content">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Alex Carter</h1>
+          <h2>Indie Game Developer • Unity & C#</h2>
+          <p class="intro">
+            I build atmospheric worlds, memorable gameplay loops, and polished
+            experiences for PC and console. From prototyping mechanics to
+            shipping cinematic scenes, I bring stories to life in Unity.
+          </p>
+          <div class="hero-tags">
+            <span>Unity Engine</span>
+            <span>C# Gameplay</span>
+            <span>Game Design</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">View Games</a>
+            <a class="btn ghost" href="#contact">Let's Talk</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="pc-setup" aria-hidden="true">
+            <div class="pc-screen">
+              <div class="pc-screen-glow"></div>
+              <div class="pc-screen-bar"></div>
+              <div class="pc-screen-bar"></div>
+            </div>
+            <div class="pc-base"></div>
+            <div class="pc-keyboard">
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="pc-cpu"></div>
+            <div class="pc-console"></div>
+          </div>
+          <div class="hero-metrics">
+            <div class="hero-stat">
+              <span>6+</span>
+              <p>Years Experience</p>
+            </div>
+            <div class="hero-stat">
+              <span>25+</span>
+              <p>Projects Delivered</p>
+            </div>
+            <div class="hero-stat">
+              <span>12</span>
+              <p>Design Awards</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about section">
+        <div class="section-header">
+          <h3>About Me</h3>
+          <p>
+            I'm a multidisciplinary creative who bridges product strategy and
+            front-end development. I collaborate closely with teams to deliver
+            elegant, accessible, and results-driven experiences.
+          </p>
+        </div>
+        <div class="about-grid">
+          <article class="about-card">
+            <h4>Design Philosophy</h4>
+            <p>
+              Every design decision should serve a purpose. I focus on clarity,
+              consistency, and delight to help users achieve their goals
+              effortlessly.
+            </p>
+          </article>
+          <article class="about-card">
+            <h4>Collaboration</h4>
+            <p>
+              I thrive in cross-functional teams, translating feedback into
+              actionable design improvements and building interfaces that feel
+              cohesive.
+            </p>
+          </article>
+          <article class="about-card">
+            <h4>Continuous Growth</h4>
+            <p>
+              Learning fuels my work. I'm always exploring new tools, motion
+              patterns, and interaction trends to keep projects fresh.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="skills section">
+        <div class="section-header">
+          <h3>Skills</h3>
+          <p>
+            A balanced mix of visual design, front-end engineering, and product
+            thinking to support end-to-end delivery.
+          </p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-header">
+              <span>UI/UX Design</span>
+              <span>90%</span>
+            </div>
+            <div class="skill-bar" data-level="90">
+              <span class="skill-fill"></span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-header">
+              <span>HTML & CSS</span>
+              <span>95%</span>
+            </div>
+            <div class="skill-bar" data-level="95">
+              <span class="skill-fill"></span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-header">
+              <span>JavaScript</span>
+              <span>85%</span>
+            </div>
+            <div class="skill-bar" data-level="85">
+              <span class="skill-fill"></span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-header">
+              <span>Design Systems</span>
+              <span>88%</span>
+            </div>
+            <div class="skill-bar" data-level="88">
+              <span class="skill-fill"></span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-header">
+              <span>Product Strategy</span>
+              <span>80%</span>
+            </div>
+            <div class="skill-bar" data-level="80">
+              <span class="skill-fill"></span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-header">
+              <span>Prototyping</span>
+              <span>92%</span>
+            </div>
+            <div class="skill-bar" data-level="92">
+              <span class="skill-fill"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="projects section">
+        <div class="section-header">
+          <h3>Featured Projects</h3>
+          <p>
+            A selection of recent work that highlights my approach to design,
+            storytelling, and product impact.
+          </p>
+        </div>
+        <div class="projects-showcase">
+          <div class="project-highlight">
+            <button
+              class="project-nav"
+              type="button"
+              data-direction="prev"
+              aria-label="Previous project"
+            >
+              ❮
+            </button>
+            <div class="project-highlight-card">
+              <p class="project-kicker">Featured Game</p>
+              <h4 id="project-title">No Man's Land</h4>
+              <p id="project-description">
+                A third-person survival game where you race against time, craft
+                tools, and decode alien ruins to return home.
+              </p>
+              <p id="project-tech" class="project-tech">C# (Unity)</p>
+              <div class="project-links">
+                <a
+                  class="btn secondary"
+                  href="#"
+                  aria-label="View No Man's Land demo"
+                  >View Demo</a
+                >
+                <a class="btn ghost" href="#" aria-label="View source on GitHub"
+                  >Source</a
+                >
+              </div>
+            </div>
+            <button
+              class="project-nav"
+              type="button"
+              data-direction="next"
+              aria-label="Next project"
+            >
+              ❯
+            </button>
+            <div class="project-dots" role="tablist">
+              <button class="dot active" type="button" data-index="0"></button>
+              <button class="dot" type="button" data-index="1"></button>
+              <button class="dot" type="button" data-index="2"></button>
+            </div>
+          </div>
+          <div class="projects-list">
+            <article class="project-item is-active" data-index="0">
+              <div class="project-icon">🎮</div>
+              <div>
+                <h4>No Man's Land</h4>
+                <p>Third-person survival adventure with cinematic lighting.</p>
+              </div>
+              <div class="project-actions">
+                <a href="#" aria-label="No Man's Land on GitHub">GitHub</a>
+                <a href="#" aria-label="No Man's Land demo">Demo</a>
+              </div>
+            </article>
+            <article class="project-item" data-index="1">
+              <div class="project-icon">🧭</div>
+              <div>
+                <h4>Echoes of Auria</h4>
+                <p>Story-driven exploration game with puzzle relics.</p>
+              </div>
+              <div class="project-actions">
+                <a href="#" aria-label="Echoes of Auria on GitHub">GitHub</a>
+                <a href="#" aria-label="Echoes of Auria demo">Demo</a>
+              </div>
+            </article>
+            <article class="project-item" data-index="2">
+              <div class="project-icon">🚀</div>
+              <div>
+                <h4>Starforge Outpost</h4>
+                <p>Base-building prototype with modular crafting systems.</p>
+              </div>
+              <div class="project-actions">
+                <a href="#" aria-label="Starforge Outpost on GitHub">GitHub</a>
+                <a href="#" aria-label="Starforge Outpost demo">Demo</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact section">
+        <div class="section-header">
+          <h3>Contact</h3>
+          <p>
+            Have a project in mind or want to collaborate? Let's build something
+            meaningful together.
+          </p>
+        </div>
+        <form class="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Full Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Jordan Lee"
+              required
+            />
+            <small class="error-message"></small>
+          </div>
+          <div class="form-row">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@email.com"
+              required
+            />
+            <small class="error-message"></small>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Tell me about your project or idea..."
+              required
+            ></textarea>
+            <small class="error-message"></small>
+          </div>
+          <button type="submit" class="btn primary">Send Message</button>
+          <p class="form-success" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© 2024 Alex Carter. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
