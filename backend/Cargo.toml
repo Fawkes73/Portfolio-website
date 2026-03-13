@@ -1,0 +1,49 @@
+[workspace]
+members = [
+  "core/messaging-gateway",
+  "core/encryption-system",
+  "core/message-storage",
+  "core/spam-detection",
+  "core/connection-manager",
+  "services/auth-service",
+  "services/presence-service",
+  "services/notification-service",
+  "services/moderation-service",
+  "services/community-service",
+  "services/business-service",
+  "services/ad-service",
+  "shared/common",
+  "shared/events"
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+authors = ["Platform Engineering"]
+
+[workspace.dependencies]
+anyhow = "1"
+axum = { version = "0.7", features = ["ws", "macros"] }
+chrono = { version = "0.4", features = ["serde"] }
+config = "0.14"
+futures = "0.3"
+jsonwebtoken = "9"
+metrics = "0.23"
+opentelemetry = "0.26"
+opentelemetry-otlp = "0.26"
+rdkafka = { version = "0.36", features = ["tokio", "cmake-build"] }
+redis = { version = "0.27", features = ["tokio-comp", "connection-manager"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sqlx = { version = "0.8", features = ["runtime-tokio-rustls", "postgres", "chrono", "uuid"] }
+thiserror = "1"
+tokio = { version = "1", features = ["full"] }
+tower = "0.5"
+tower-http = { version = "0.6", features = ["trace", "cors"] }
+tracing = "0.1"
+tracing-opentelemetry = "0.27"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+uuid = { version = "1", features = ["v4", "serde"] }

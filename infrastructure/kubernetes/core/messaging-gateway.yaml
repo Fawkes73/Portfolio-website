@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: messaging-gateway
+spec:
+  replicas: 4
+  selector:
+    matchLabels:
+      app: messaging-gateway
+  template:
+    metadata:
+      labels:
+        app: messaging-gateway
+    spec:
+      containers:
+        - name: gateway
+          image: bharatchat/messaging-gateway:latest
+          ports:
+            - containerPort: 8080
+          env:
+            - name: RUST_LOG
+              value: info
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: messaging-gateway
+spec:
+  selector:
+    app: messaging-gateway
+  ports:
+    - port: 80
+      targetPort: 8080
